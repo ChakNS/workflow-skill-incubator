@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workflow Skill Incubator"
+  short_description: "Turn rough agent workflow ideas into skill specs"
+  default_prompt: "Use $workflow-skill-incubator to evaluate this rough agent workflow idea and turn it into a skill-ready brief."
